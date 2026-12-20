@@ -1,0 +1,66 @@
+{
+  "check_interval_ps": 0.002,
+  "checkpoint_interval_ps": 0.004,
+  "coordinate_interval_ps": 0.002,
+  "kind": "equilibration",
+  "parent_admission": {
+    "duration_ps": 0.05,
+    "require_pilot_screen": true
+  },
+  "restraints": {
+    "MAT": [
+      "C1",
+      "C2"
+    ]
+  },
+  "schema_version": 1,
+  "seeds": {
+    "barostat": 2026110203,
+    "thermostat": 2026110202,
+    "velocities": 2026110201
+  },
+  "stages": [
+    {
+      "barostat_frequency": 0,
+      "dt_ps": 0.002,
+      "duration_ps": 0.008,
+      "name": "NVT",
+      "restraint_k": 1000
+    },
+    {
+      "barostat_frequency": 25,
+      "dt_ps": 0.002,
+      "duration_ps": 0.008,
+      "name": "NPT_1000",
+      "restraint_k": 1000
+    },
+    {
+      "barostat_frequency": 25,
+      "dt_ps": 0.002,
+      "duration_ps": 0.008,
+      "name": "NPT_100",
+      "restraint_k": 100
+    },
+    {
+      "barostat_frequency": 25,
+      "dt_ps": 0.002,
+      "duration_ps": 0.008,
+      "name": "NPT_10",
+      "restraint_k": 10
+    },
+    {
+      "barostat_frequency": 25,
+      "dt_ps": 0.002,
+      "duration_ps": 0.008,
+      "name": "NPT_1",
+      "restraint_k": 1
+    },
+    {
+      "barostat_frequency": 25,
+      "dt_ps": 0.002,
+      "duration_ps": 0.008,
+      "name": "NPT_FREE",
+      "restraint_k": 0
+    }
+  ]
+}

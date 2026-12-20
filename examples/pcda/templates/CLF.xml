@@ -1,0 +1,64 @@
+<?xml version="1.0" ?>
+<System openmmVersion="8.5.2" type="System" version="1">
+	<PeriodicBoxVectors>
+		<A x="2" y="0" z="0"/>
+		<B x="0" y="2" z="0"/>
+		<C x="0" y="0" z="2"/>
+	</PeriodicBoxVectors>
+	<Particles>
+		<Particle mass="35.4532"/>
+		<Particle mass="12.01078"/>
+		<Particle mass="35.4532"/>
+		<Particle mass="35.4532"/>
+		<Particle mass="1.007947"/>
+	</Particles>
+	<Constraints>
+		<Constraint d=".10939788916649999" p1="1" p2="4"/>
+	</Constraints>
+	<Forces>
+		<Force alpha="0" cutoff="1" dispersionCorrection="1" ewaldTolerance=".0005" exceptionsUsePeriodic="0" forceGroup="0" includeDirectSpace="1" ljAlpha="0" ljnx="0" ljny="0" ljnz="0" method="0" name="NonbondedForce" nx="0" ny="0" nz="0" recipForceGroup="-1" rfDielectric="78.3" switchingDistance="-1" type="NonbondedForce" useSwitchingFunction="0" version="4">
+			<GlobalParameters/>
+			<ParticleOffsets/>
+			<ExceptionOffsets/>
+			<Particles>
+				<Particle eps="1.111270837866897" q="-.1142" sig=".3307527806460624"/>
+				<Particle eps=".45538911611061844" q=".2237" sig=".337953176162662"/>
+				<Particle eps="1.111270837866897" q="-.1142" sig=".3307527806460624"/>
+				<Particle eps="1.111270837866897" q="-.1142" sig=".3307527806460624"/>
+				<Particle eps=".06568879999999999" q=".1189" sig=".21149935568651654"/>
+			</Particles>
+			<Exceptions>
+				<Exception eps="0" p1="0" p2="1" q="0" sig="1"/>
+				<Exception eps="0" p1="0" p2="2" q="0" sig="1"/>
+				<Exception eps="0" p1="1" p2="2" q="0" sig="1"/>
+				<Exception eps="0" p1="0" p2="3" q="0" sig="1"/>
+				<Exception eps="0" p1="1" p2="3" q="0" sig="1"/>
+				<Exception eps="0" p1="2" p2="3" q="0" sig="1"/>
+				<Exception eps="0" p1="0" p2="4" q="0" sig="1"/>
+				<Exception eps="0" p1="1" p2="4" q="0" sig="1"/>
+				<Exception eps="0" p1="2" p2="4" q="0" sig="1"/>
+				<Exception eps="0" p1="3" p2="4" q="0" sig="1"/>
+			</Exceptions>
+		</Force>
+		<Force forceGroup="0" name="PeriodicTorsionForce" type="PeriodicTorsionForce" usesPeriodic="0" version="2">
+			<Torsions/>
+		</Force>
+		<Force forceGroup="0" name="HarmonicAngleForce" type="HarmonicAngleForce" usesPeriodic="0" version="2">
+			<Angles>
+				<Angle a="1.9188319964264946" k="559.2803824294216" p1="0" p2="1" p3="2"/>
+				<Angle a="1.9188319964264946" k="559.2803824294216" p1="0" p2="1" p3="3"/>
+				<Angle a="1.9188319964264946" k="559.2803824294216" p1="0" p2="1" p3="4"/>
+				<Angle a="1.9188319964264946" k="559.2803824294216" p1="2" p2="1" p3="3"/>
+				<Angle a="1.9188319964264946" k="559.2803824294216" p1="2" p2="1" p3="4"/>
+				<Angle a="1.9188319964264946" k="559.2803824294216" p1="3" p2="1" p3="4"/>
+			</Angles>
+		</Force>
+		<Force forceGroup="0" name="HarmonicBondForce" type="HarmonicBondForce" usesPeriodic="0" version="2">
+			<Bonds>
+				<Bond d=".18020307897979998" k="101834.95358115865" p1="0" p2="1"/>
+				<Bond d=".18020307897979998" k="101834.95358115865" p1="1" p2="2"/>
+				<Bond d=".18020307897979998" k="101834.95358115865" p1="1" p2="3"/>
+			</Bonds>
+		</Force>
+	</Forces>
+</System>

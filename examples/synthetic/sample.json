@@ -1,0 +1,84 @@
+{
+  "analysis": {
+    "contact_cutoff_nm": 0.45,
+    "head_contact_cutoff_nm": 0.45,
+    "max_lag_fraction": 0.5,
+    "probe_nm": 0.14,
+    "radii_nm_by_element": {
+      "C": 0.17
+    },
+    "surface_points": 48
+  },
+  "box_nm": [
+    6.0,
+    6.0,
+    6.0
+  ],
+  "drying": {
+    "collection_interval_ps": 0.002,
+    "dt_ps": 0.001,
+    "duration_ps": 0.004,
+    "friction_per_ps": 1.0,
+    "periodic_z_margin_nm": 0.1,
+    "save_interval_ps": 0.002,
+    "solute_collection_margin_nm": 0.1,
+    "stop_when_solvent_at_most": 0,
+    "temperature_K": 298.15,
+    "vacuum_box_multiplier_z": 4.0,
+    "vapor_gap_nm": 1.0
+  },
+  "lineage_id": "synthetic-fresh-1",
+  "provenance": {
+    "purpose": "Artificial software fixture only; no material or physical validation"
+  },
+  "sample_id": "synthetic-software-check",
+  "schema_version": 1,
+  "seeds": {
+    "barostat": 4,
+    "packing": 1,
+    "thermostat": 3,
+    "velocities": 2
+  },
+  "species": [
+    {
+      "count": 3,
+      "name": "MAT",
+      "role": "solute",
+      "selections": {
+        "axis": [
+          "C1",
+          "C2"
+        ],
+        "contact": [
+          "C1",
+          "C2"
+        ],
+        "head": [
+          "C1"
+        ]
+      },
+      "template_pdb": "templates/MAT.pdb",
+      "template_xml": "templates/MAT.xml"
+    },
+    {
+      "count": 4,
+      "name": "BTH",
+      "role": "solvent",
+      "selections": {},
+      "template_pdb": "templates/BTH.pdb",
+      "template_xml": "templates/BTH.xml"
+    }
+  ],
+  "wet": {
+    "barostat_frequency": 25,
+    "com_frequency": 100,
+    "constraint_tolerance": 1e-06,
+    "cutoff_nm": 1.0,
+    "dt_ps": 0.002,
+    "ewald_tolerance": 0.0005,
+    "friction_per_ps": 1.0,
+    "pressure_bar": 1.0,
+    "switch_nm": 0.9,
+    "temperature_K": 298.15
+  }
+}

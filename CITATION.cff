@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite PCDA MOSAIC and the SPADES dataset separately."
+title: "PCDA MOSAIC — Molecular Organization, Surface Accessibility and Interfacial Contacts"
+type: software
+version: "0.2.3"
+authors:
+  - name: "Nacre Systems"
+repository-code: "https://github.com/Nacre-Systems/PCDA-MOSAIC"
+license: MIT

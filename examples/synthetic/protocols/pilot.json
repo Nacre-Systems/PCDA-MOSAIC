@@ -1,0 +1,79 @@
+{
+  "check_interval_ps": 0.002,
+  "checkpoint_interval_ps": 0.004,
+  "coordinate_interval_ps": 0.002,
+  "kind": "pilot",
+  "minimization": {
+    "max_iterations": 20,
+    "tolerance_kj_mol_nm": 10.0
+  },
+  "restraints": {
+    "MAT": [
+      "C1",
+      "C2"
+    ]
+  },
+  "schema_version": 1,
+  "screen": {
+    "density_relative_tolerance": 1.0,
+    "min_samples": 2,
+    "stage": "NPT_FREE",
+    "temperature_tolerance_K": 1000.0
+  },
+  "seeds": {
+    "barostat": 2026091906,
+    "thermostat": 2026091905,
+    "velocities": 2026091904
+  },
+  "stages": [
+    {
+      "barostat_frequency": 0,
+      "dt_ps": 0.0005,
+      "duration_ps": 0.002,
+      "name": "NVT_START",
+      "restraint_k": 1000
+    },
+    {
+      "barostat_frequency": 0,
+      "dt_ps": 0.002,
+      "duration_ps": 0.008,
+      "name": "NVT",
+      "restraint_k": 1000
+    },
+    {
+      "barostat_frequency": 25,
+      "dt_ps": 0.002,
+      "duration_ps": 0.008,
+      "name": "NPT_1000",
+      "restraint_k": 1000
+    },
+    {
+      "barostat_frequency": 25,
+      "dt_ps": 0.002,
+      "duration_ps": 0.008,
+      "name": "NPT_100",
+      "restraint_k": 100
+    },
+    {
+      "barostat_frequency": 25,
+      "dt_ps": 0.002,
+      "duration_ps": 0.008,
+      "name": "NPT_10",
+      "restraint_k": 10
+    },
+    {
+      "barostat_frequency": 25,
+      "dt_ps": 0.002,
+      "duration_ps": 0.008,
+      "name": "NPT_1",
+      "restraint_k": 1
+    },
+    {
+      "barostat_frequency": 25,
+      "dt_ps": 0.002,
+      "duration_ps": 0.008,
+      "name": "NPT_FREE",
+      "restraint_k": 0
+    }
+  ]
+}

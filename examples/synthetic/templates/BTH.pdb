@@ -1,0 +1,7 @@
+REMARK   1 CREATED WITH OPENMM 8.6, 2026-11-02
+HETATM    1  C1  BTH A   1       0.000   0.000   0.000  1.00  0.00           C  
+HETATM    2  C2  BTH A   1       1.500   0.000   0.000  1.00  0.00           C  
+TER       3      BTH A   1
+CONECT    1    2
+CONECT    2    1
+END

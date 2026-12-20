@@ -1,0 +1,23 @@
+include README.md
+include LICENSE
+recursive-include docs *.md
+exclude docs/implementation-plan.md
+exclude docs/protocol-port-plan.md
+exclude docs/validation.md
+recursive-include wet_simulation *.md
+recursive-include wet_analysis *.md
+recursive-include drying_simulation *.md
+recursive-include drying_analysis *.md
+recursive-include virtual_polymerization *.md
+recursive-include functional_group_accessibility *.md *.cpp
+recursive-include analyte_encounters *.md
+recursive-include reproducibility *.md
+recursive-include reproducibility/locks *.txt
+include docs/spades-implementations.csv
+include CITATION.cff
+recursive-include examples *.md *.json *.pdb *.xml *.cif
+recursive-include tests *.py
+recursive-include environment *.txt *.json *.md
+prune _sources
+prune outputs
+prune provenance

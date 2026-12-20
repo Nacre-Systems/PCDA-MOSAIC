@@ -1,0 +1,101 @@
+{
+  "force_field": "OpenFF Sage 2.2.1",
+  "offxml_sha256": "53854c904e69ae2a39aa50a17054087df51032a4e494e257eb577395a74785a7",
+  "versions": {
+    "openff-toolkit": "0.19.0",
+    "openff-interchange": "0.5.4",
+    "openmm": "8.5.2",
+    "rdkit": "2023.9.6"
+  },
+  "molecules": {
+    "acetone": {
+      "smiles": "[H][C]([H])([H])[C](=[O])[C]([H])([H])[H]",
+      "input_smiles": "CC(=O)C",
+      "formula": "C3H6O",
+      "atoms": 10,
+      "residue": "ACE",
+      "formal_charge_e": 0.0,
+      "partial_charges_e": [
+        -0.2041,
+        0.5631,
+        -0.5311,
+        -0.2041,
+        0.0627,
+        0.0627,
+        0.0627,
+        0.0627,
+        0.0627,
+        0.0627
+      ],
+      "partial_charge_sum_e": 0.0,
+      "charge_method": "ordinary AM1-BCC",
+      "backend": "AmberTools",
+      "conformer_seed": 2026101001,
+      "constraints": 6,
+      "bonds": 9,
+      "file_hashes": {
+        "ACE.xml": "3c8b218dc52ca9299ec744510c7e3e16047d4fc48adbabd082b36b53cff74ac3",
+        "ACE.pdb": "b567bc420ae511b6c51dc1cefd52372cf4c88b68b52b1409fc50fcb9ea3331bd"
+      }
+    },
+    "thf": {
+      "smiles": "[H][C]1([H])[O][C]([H])([H])[C]([H])([H])[C]1([H])[H]",
+      "input_smiles": "C1CCOC1",
+      "formula": "C4H8O",
+      "atoms": 13,
+      "residue": "THF",
+      "formal_charge_e": 0.0,
+      "partial_charges_e": [
+        -0.10640000000000001,
+        -0.10640000000000001,
+        0.1274,
+        -0.4276,
+        0.1274,
+        0.051699999999999996,
+        0.051699999999999996,
+        0.051699999999999996,
+        0.051699999999999996,
+        0.04469999999999999,
+        0.04469999999999999,
+        0.04469999999999999,
+        0.04469999999999999
+      ],
+      "partial_charge_sum_e": -5.551115123125783e-17,
+      "charge_method": "ordinary AM1-BCC",
+      "backend": "AmberTools",
+      "conformer_seed": 2026101002,
+      "constraints": 8,
+      "bonds": 13,
+      "file_hashes": {
+        "THF.xml": "272f558ca908d015923daac16bb98a5dd55971327bf1ac482c9a1c5ad69a1b3e",
+        "THF.pdb": "59be0676e213d46348573294e3b9e23a19389da6f0dc5559445610d44f5c99c1"
+      }
+    },
+    "chloroform": {
+      "smiles": "[H][C]([Cl])([Cl])[Cl]",
+      "input_smiles": "ClC(Cl)Cl",
+      "formula": "CHCl3",
+      "atoms": 5,
+      "residue": "CLF",
+      "formal_charge_e": 0.0,
+      "partial_charges_e": [
+        -0.1142,
+        0.2237,
+        -0.1142,
+        -0.1142,
+        0.1189
+      ],
+      "partial_charge_sum_e": 2.7755575615628914e-17,
+      "charge_method": "ordinary AM1-BCC",
+      "backend": "AmberTools",
+      "conformer_seed": 2026101003,
+      "constraints": 1,
+      "bonds": 4,
+      "file_hashes": {
+        "CLF.xml": "deb798dc11be8c06d17c088e116a4a6ff915c1159eb6d58ce2049f69ac2c14d1",
+        "CLF.pdb": "3c3efedfa41238d35ad9b12dca332a41fdfbb7b8f94dd36d98fbbb7b4fb9767a"
+      }
+    }
+  },
+  "validation": "parameter assignment and charge/connectivity checks; condensed-phase validation NOT_ESTABLISHED"
+}

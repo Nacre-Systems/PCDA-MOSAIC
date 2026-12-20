@@ -1,0 +1,138 @@
+{
+  "analysis": {
+    "contact_cutoff_nm": 0.45,
+    "head_contact_cutoff_nm": 0.45,
+    "max_lag_fraction": 0.5,
+    "probe_nm": 0.14,
+    "radii_nm_by_element": {
+      "C": 0.17,
+      "Cl": 0.175,
+      "H": 0.12,
+      "O": 0.152
+    },
+    "surface_points": 960
+  },
+  "box_nm": [
+    12.583750954288831,
+    12.583750954288831,
+    12.583750954288831
+  ],
+  "drying": {
+    "collection_interval_ps": 5.0,
+    "dt_ps": 0.001,
+    "duration_ps": 5100.0,
+    "friction_per_ps": 1.0,
+    "initialization": {
+      "minimize_max_iterations": 100,
+      "minimize_tolerance_kj_mol_nm": 10.0,
+      "pilot_duration_ps": 100.0,
+      "pilot_temperature_bounds_K": [
+        280.0,
+        315.0
+      ],
+      "preflight_steps": 100,
+      "velocity_mode": "thermal"
+    },
+    "minimum_free_gib": 12.0,
+    "periodic_z_margin_nm": 0.5,
+    "runtime_free_gib": 2.0,
+    "runtime_limit_hours": 120.0,
+    "save_interval_ps": 50.0,
+    "solute_collection_margin_nm": 1.0,
+    "stop_when_solvent_at_most": 0,
+    "temperature_K": 298.15,
+    "temperature_bounds_K": [
+      100.0,
+      600.0
+    ],
+    "vacuum_box_multiplier_z": 4.0,
+    "vapor_gap_nm": 4.0
+  },
+  "lineage_id": "pcda-thf-example-fresh-1",
+  "provenance": {
+    "charge_model": "AmberTools AM1-BCC, not ELF10",
+    "composition_source_id": 90,
+    "force_field": "OpenFF Sage 2.2.1",
+    "historical_engine": "OpenMM 8.5.2",
+    "historical_packing_seed": 2026101301,
+    "purpose": "Reference composition with new explicit example seeds; not an exact historical restart",
+    "status": "configuration example; no production run by this package"
+  },
+  "sample_id": "pcda-thf-example",
+  "schema_version": 1,
+  "seeds": {
+    "barostat": 1193,
+    "packing": 1190,
+    "thermostat": 1192,
+    "velocities": 1191
+  },
+  "species": [
+    {
+      "count": 120,
+      "name": "PCD",
+      "role": "solute",
+      "selections": {
+        "axis": [
+          "C13",
+          "C16"
+        ],
+        "contact": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "C7",
+          "C8",
+          "C9",
+          "C10",
+          "C11",
+          "C12",
+          "C13",
+          "C14",
+          "C15",
+          "C16",
+          "C17",
+          "C18",
+          "C19",
+          "C20",
+          "C21",
+          "C22",
+          "C23",
+          "C24",
+          "C25",
+          "O1",
+          "O2"
+        ],
+        "head": [
+          "C25",
+          "O1",
+          "O2"
+        ]
+      },
+      "template_pdb": "templates/PCD.pdb",
+      "template_xml": "templates/PCD.xml"
+    },
+    {
+      "count": 14678,
+      "name": "THF",
+      "role": "solvent",
+      "selections": {},
+      "template_pdb": "templates/THF.pdb",
+      "template_xml": "templates/THF.xml"
+    }
+  ],
+  "wet": {
+    "barostat_frequency": 25,
+    "com_frequency": 100,
+    "constraint_tolerance": 1e-06,
+    "cutoff_nm": 1.0,
+    "dt_ps": 0.002,
+    "ewald_tolerance": 0.0005,
+    "friction_per_ps": 1.0,
+    "pressure_bar": 1.0,
+    "switch_nm": 0.9,
+    "temperature_K": 298.15
+  }
+}

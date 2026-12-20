@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+outputs/
+.venv/
+
+# Local source archive and preparation records are preserved outside the release.
+/_sources/
+/provenance/
+/docs/implementation-plan.md
+/docs/protocol-port-plan.md
+/docs/validation.md
+.DS_Store

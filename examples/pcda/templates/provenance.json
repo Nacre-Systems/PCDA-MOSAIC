@@ -1,0 +1,108 @@
+{
+  "source_files": {
+    "system.xml": "bfaa745c19b3155b3dcd66982a4530a4e834f1aa212249e582a2a80651eb67b1",
+    "structure.pdb": "28b45a8ba52dcbf31f9c73821d78ec7341da7f0a1c55a0369da6fb7ede5db6b0",
+    "parameter-provenance.json": "aa22b441ad2c8bbf8e3a4efcd1fcaebf1b8b960ecd14584751a8b2362dbb83fc"
+  },
+  "openmm_version": "8.5.2",
+  "molecules": {
+    "PCD": {
+      "count_in_reference": 8,
+      "atoms": 69,
+      "all_reference_copies_identical": true
+    },
+    "ETO": {
+      "count_in_reference": 1363,
+      "atoms": 9,
+      "all_reference_copies_identical": true
+    },
+    "HOH": {
+      "model": "OpenMM standard TIP3P",
+      "atoms": 3,
+      "rigid_constraints": 3
+    }
+  },
+  "parameter_provenance": {
+    "base_environment_lock_sha256": "sha256:18795e5d614841cf84d1530e9487d4d553a13dcd685ebf96d591dce14f964881",
+    "density_source": "NIST_298.15K_ETHANOL_V1",
+    "force_field": {
+      "charge_backend": "AmberTools",
+      "charge_model_id": "AM1_BCC",
+      "force_field_id": "OPENFF_SAGE_2_2_1",
+      "offxml": "openff-2.2.1.offxml"
+    },
+    "formal_charge_e": 0,
+    "input_hashes": {
+      "ethanol_identity_sha256": "sha256:ea9220b7f697662d090f94bb3953f0daadb78f96d20eb577d98d616149bc53c2",
+      "force_field_sha256": "sha256:1b24deb47970bae2d179a5b4e023d4a57c9c78614fe431f1670e3f75e0012c3a",
+      "packmol_input_sha256": "sha256:e3dd7f506ed9cb44417d46fca0a0c75c3f1e1054ab9d2cc020c2d4174c164ec4",
+      "pcda_registry_record_sha256": "sha256:216f6db6c677461e8321f1f3ba9fd3a9d5a78ac5545b5370b6c878c52ab4386a"
+    },
+    "molecule_counts": {
+      "ETHANOL": 1363,
+      "PCDA": 8
+    },
+    "molecules": [
+      {
+        "assigned_charge_e": -4.128641872824801e-16,
+        "atoms_per_molecule": 69,
+        "canonical_smiles": "CCCCCCCCCCCCC#CC#CCCCCCCCCC(=O)O",
+        "charge_method": "AM1_BCC",
+        "formal_charge_e": 0,
+        "label": "PCDA",
+        "molecule_count": 8,
+        "molecule_id": "PCDA_MONOMER_V1",
+        "residue_name": "PCD"
+      },
+      {
+        "assigned_charge_e": -1.3877787807814457e-16,
+        "atoms_per_molecule": 9,
+        "canonical_smiles": "CCO",
+        "charge_method": "AM1_BCC",
+        "formal_charge_e": 0,
+        "label": "ETHANOL",
+        "molecule_count": 1363,
+        "molecule_id": "ETHANOL_V1",
+        "residue_name": "ETO"
+      }
+    ],
+    "package_versions": {
+      "AmberTools": "23.3",
+      "OpenFF Force Fields": "2024.09.0",
+      "OpenFF Interchange": "0.5.4",
+      "OpenFF Toolkit": "0.19.0",
+      "OpenMM": "8.5.2",
+      "Packmol": "21.2.1",
+      "RDKit": "2023.09.6"
+    },
+    "particle_count": 12819,
+    "preparation_commands": [
+      {
+        "argv": [
+          "packmol"
+        ],
+        "command_id": "PACKMOL",
+        "return_code": 0,
+        "stderr_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdin_sha256": "sha256:e3dd7f506ed9cb44417d46fca0a0c75c3f1e1054ab9d2cc020c2d4174c164ec4",
+        "stdout_sha256": "sha256:c7c6324873df83cce5f7ddd5ff937b97d1084d7919107a63293d9e70b9125c68"
+      }
+    ],
+    "profile_sha256": "sha256:b4b7b148346d22aa11f3a740ef8563d6e87d7334d4f47083d1c5a2d7d5d5a64f",
+    "protocol_sha256": "sha256:7a13289515cec7173c3e83b536921fad39628285467f65c9db7a699b84d29721",
+    "resolved_environment_lock_sha256": "sha256:b37ab41a3f9bafc7cbf79e2627ba998c55cdf658ea974031178e1a01adfc9a20",
+    "schema_version": "representative-preparation-provenance.v1",
+    "scientific_promotion_allowed": false,
+    "scope": "EXPLORATORY_UNVALIDATED",
+    "seeds": {
+      "barostat": 2026082306,
+      "construction_ledger": 2026082307,
+      "ethanol_conformer": 2026082303,
+      "packmol": 2026082301,
+      "pcda_conformer": 2026082302,
+      "thermostat": 2026082305,
+      "velocity": 2026082304
+    },
+    "solvent_model": "EXPLICIT_ETHANOL"
+  }
+}
