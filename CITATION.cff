@@ -4,6 +4,12 @@ title: "PCDA MOSAIC — Molecular Organization, Surface Accessibility and Interf
 type: software
 version: "0.2.3"
 authors:
-  - name: "Nacre Systems"
+  - given-names: "Hojin"
+    family-names: "Seo"
+    affiliation: "Nacre Systems"
+  - given-names: "Brian"
+    family-names: "Yu"
+    affiliation: "Nacre Systems"
+doi: "10.5281/zenodo.25451234"
 repository-code: "https://github.com/Nacre-Systems/PCDA-MOSAIC"
 license: MIT
