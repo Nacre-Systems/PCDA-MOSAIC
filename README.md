@@ -4,7 +4,7 @@
 
 PCDA MOSAIC traces 10,12-pentacosadiynoic acid (PCDA) from solution preparation through solvent removal and film reconstruction. It measures which carboxyl groups are exposed and where intact analyte salts can make contact with a frozen film.
 
-**PCDA MOSAIC v0.2.3** pairs with **SPADES v1.0.0** (Solvent-dependent PCDA Assembly, Drying, and Encounter Screening). Use the [replay guide](reproducibility/README.md) for installation, exact input checks and expected results. The [SPADES implementation inventory](docs/spades-implementations.csv) maps all 29 archived source files to their roles.
+**PCDA MOSAIC v0.2.4** verifies [**SPADES v1.0.0**](https://doi.org/10.5281/zenodo.25456658) (Solvent-dependent PCDA Assembly, Drying, and Encounter Screening). Use the [replay guide](reproducibility/README.md) for installation, exact input checks and expected results. The [SPADES implementation inventory](docs/spades-implementations.csv) maps all 29 archived source files to their roles.
 
 Each solvent contributes one frozen specimen. The analyses describe those specimens and registered approach geometries. They cannot establish a replicated solvent effect, reaction yield, retention, binding affinity or sensor response.
 
@@ -31,7 +31,7 @@ The original working sources are preserved separately. Historical source snapsho
 
 ## Reproduce the four-solvent analysis
 
-Use the [locked Apple silicon environment](reproducibility/locks/reference-osx-arm64.explicit.txt) and the [OpenMM wheel hash](reproducibility/locks/openmm-wheel.txt). The exact binary builds matter for the 16,000 starting-pose hashes. Follow the [installation steps](reproducibility/README.md#installation) from the unpacked source distribution. Set `SPADES` to the expanded dataset directory and choose a new results folder.
+Use the [locked Apple silicon environment](reproducibility/locks/reference-osx-arm64.explicit.txt) and the [OpenMM wheel hash](reproducibility/locks/openmm-wheel.txt). The exact binary builds matter for the 16,000 starting-pose hashes. Follow the [installation steps](reproducibility/README.md#installation) from the unpacked source distribution. Extract all SPADES stage archives together into one clean dataset root. Set `SPADES` to the directory containing `VERSION` and the seven numbered directories. Choose a new results folder outside that root.
 
 ```sh
 "$envdir/bin/pcda-mosaic-verify" "$SPADES" ../pcda-mosaic-spades-results --pcda-examples examples/pcda
@@ -107,6 +107,8 @@ Four source-comparison tests skip in this repository because they require the se
 
 The saved-data workflow verifies the supplied frames and analysis records. Full trajectory regeneration and production GPU validation remain separate work. Native checkpoints restore the committed state; bitwise identity with an uninterrupted stochastic NPT trajectory is not promised. Historical campaign checkpoint layouts are not silently imported by these APIs. Short software checks do not establish equilibration, realistic evaporation kinetics, polymerization or sensing performance.
 
-## License
+## Citation and rights
 
-[MIT License](LICENSE), copyright 2026 Nacre Systems. The data require separate credit and license confirmation. MIT remains provisional for SPADES. This software license does not authorize distribution of the dataset.
+Cite [PCDA MOSAIC v0.2.4](CITATION.cff) and [SPADES v1.0.0](https://doi.org/10.5281/zenodo.25456658) separately. The DOI [10.5281/zenodo.25451234](https://doi.org/10.5281/zenodo.25451234) identifies only the earlier **PCDA MOSAIC v0.2.3** software release.
+
+PCDA MOSAIC is available under the [MIT License](LICENSE), copyright 2026 Nacre Systems. Hojin Seo, Brian Yu, Soohyun Lee and Juyeon Yu are the creators of SPADES v1.0.0. The original dataset is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the dataset’s RIGHTS.md for third-party terms.

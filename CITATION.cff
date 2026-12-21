@@ -1,8 +1,8 @@
 cff-version: 1.2.0
-message: "Cite PCDA MOSAIC and the SPADES dataset separately."
+message: "Cite PCDA MOSAIC and the SPADES dataset (https://doi.org/10.5281/zenodo.25456658) separately."
 title: "PCDA MOSAIC — Molecular Organization, Surface Accessibility and Interfacial Contacts"
 type: software
-version: "0.2.3"
+version: "0.2.4"
 authors:
   - given-names: "Hojin"
     family-names: "Seo"
@@ -10,6 +10,5 @@ authors:
   - given-names: "Brian"
     family-names: "Yu"
     affiliation: "Nacre Systems"
-doi: "10.5281/zenodo.25451234"
 repository-code: "https://github.com/Nacre-Systems/PCDA-MOSAIC"
 license: MIT

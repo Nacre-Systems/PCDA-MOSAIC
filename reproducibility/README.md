@@ -1,13 +1,13 @@
-# Reproduce SPADES v1.0.0 with PCDA MOSAIC v0.2.3
+# Reproduce SPADES v1.0.0 with PCDA MOSAIC v0.2.4
 
-This verifier supports SPADES v1.0.0 (Solvent-dependent PCDA Assembly, Drying, and Encounter Screening). Use its seven expanded directories and root files. Replay reads the saved frames, arrays and XML, rebuilds the derived records and rescores the registered paths. It runs installed code only. It requires no dynamics, new placements, private source archives or additional encounter draws.
+This verifier checks [SPADES v1.0.0](https://doi.org/10.5281/zenodo.25456658) (Solvent-dependent PCDA Assembly, Drying, and Encounter Screening). Replay reads the saved frames, arrays and XML, rebuilds the derived records and rescores the registered paths. It runs installed code only. It requires no dynamics, new placements, private source archives or additional encounter draws.
 
 ## Installation
 
-From the source checkout or unpacked `pcda_mosaic-0.2.3.tar.gz` on macOS arm64, use micromamba and a new environment. The [explicit lock](locks/reference-osx-arm64.explicit.txt) gives archive URLs and SHA-256 digests for all 32 packages, including CPython 3.12.14, NumPy 2.5.2 `py312hff34920_1` and SciPy 1.18.0 `py312h4519d97_0`. The [additional wheel](locks/openmm-wheel.txt) pins OpenMM 8.6.1. Provide a C++11 compiler as `c++` or `CXX` for the packaged surface-access kernel. The reference compiler is Apple clang 21.0.0. Leave approximately 1 GB for temporary files in addition to the environment and dataset.
+From the source checkout or unpacked `pcda_mosaic-0.2.4.tar.gz` on macOS arm64, use micromamba and a new environment. The [explicit lock](locks/reference-osx-arm64.explicit.txt) gives archive URLs and SHA-256 digests for all 32 packages, including CPython 3.12.14, NumPy 2.5.2 `py312hff34920_1` and SciPy 1.18.0 `py312h4519d97_0`. The [additional wheel](locks/openmm-wheel.txt) pins OpenMM 8.6.1. Provide a C++11 compiler as `c++` or `CXX` for the packaged surface-access kernel. The reference compiler is Apple clang 21.0.0. Leave approximately 1 GB for temporary files in addition to the environment and dataset.
 
 ```sh
-envdir="$PWD/../pcda-mosaic-023-env"
+envdir="$PWD/../pcda-mosaic-024-env"
 micromamba --no-rc create -y -p "$envdir" -f reproducibility/locks/reference-osx-arm64.explicit.txt
 py="$envdir/bin/python"
 "$py" -I -B -m pip install --only-binary=:all: --no-deps --require-hashes -r reproducibility/locks/openmm-wheel.txt
@@ -16,13 +16,13 @@ py="$envdir/bin/python"
 "$envdir/bin/pcda-mosaic-verify" --version
 ```
 
-For a prebuilt package substitute `"$py" -I -B -m pip install --no-index /path/to/pcda_mosaic-0.2.3-py3-none-any.whl` for the source install. The same two locks are also in SPADES under `06_reproducibility/environment/`. Network access may be required to obtain the dependencies. Replay itself is offline.
+For a prebuilt package substitute `"$py" -I -B -m pip install --no-index /path/to/pcda_mosaic-0.2.4-py3-none-any.whl` for the source install. The same two locks are also in SPADES under `06_reproducibility/environment/`. Network access may be required to obtain the dependencies. Replay itself is offline.
 
 **Why the build matters.** In a build comparison on the test Mac, the PyPI build of NumPy reproduced 8,899 of 16,000 starting-pose hashes. The conda-forge reference build of the same NumPy version reproduced all 16,000. The `spades` extra pins package versions. Use the explicit lock to select the exact builds. Before analysis, the verifier checks Python, NumPy, SciPy, operating system (`Darwin`) and architecture (`arm64`) against the reference. File integrity can be checked separately.
 
 ## Strict SPADES verification
 
-Set `SPADES` to the absolute dataset directory. Choose new output paths outside the dataset and examples. The optional first command checks files only. The second performs the entire analysis and checks all four XML template sets. The third confirms byte equality. The source distribution includes the examples. When using the wheel alone, supply their path separately or omit the optional template audit.
+Extract all SPADES stage archives together into one clean dataset root. Keep the archives and software outside that root. Set `SPADES` to the absolute path of the directory containing `VERSION` and all seven numbered directories. Choose new output paths outside the dataset and examples. The optional first command checks files only. The second performs the entire analysis and checks all four XML template sets. The third confirms byte equality. The source distribution includes the examples. When using the wheel alone, supply their path separately or omit the optional template audit.
 
 ```sh
 "$envdir/bin/pcda-mosaic-verify" "$SPADES" ../verify-files --integrity-only
@@ -30,7 +30,7 @@ Set `SPADES` to the absolute dataset directory. Choose new output paths outside 
 cmp ../verify-full/results.json "$SPADES/07_metadata/verification/results.json"
 ```
 
-Expect `status=PASS`, `scope=release`, `mode=complete`, `integrity.release_integrity=PASS`, an empty `integrity.document_changes` object, `reference_exact=true` and `templates.status=PASS` when supplied. PCDA MOSAIC pins the SPADES inventory SHA-256 to `77fb778147ed5dd019313dc69c334476ec07be4c1507c246539f3c005ff04750`. It checks 4,903 payloads, both inventory files, 4,864 source mappings and the original compact catalog. Finder metadata named `.DS_Store` is ignored. Links and unknown files fail. The compact rights notice is archived separately from the provisional SPADES terms.
+Expect `status=PASS`, `scope=release`, `mode=complete`, `integrity.release_integrity=PASS`, an empty `integrity.document_changes` object, `reference_exact=true` and `templates.status=PASS` when supplied. PCDA MOSAIC pins the SPADES inventory SHA-256 to `99637dbd2dbd83b0e70642d6aa943e2781a86c5794ecef92e1ba5c839d4695c8`. It checks 4,903 payloads, both inventory files, 4,864 source mappings and the original compact catalog. Finder metadata named `.DS_Store` is ignored. Links and unknown files fail. The archived compact rights notice is separate from the SPADES terms. SPADES v1.0.0 uses CC BY 4.0 for its original data. See the dataset’s RIGHTS.md for attribution and third-party terms.
 
 The expected SHA-256 of `results.json` is `9daa0d308e9cccfee71989aca52103bd8f0bc59c3c12ff883a466013c9d299ec`. The complete SPADES command requires byte equality with the archived reference. The CLI sets numerical thread counts before importing NumPy. It creates a compact data view under the new output directory and removes that temporary input view on exit.
 

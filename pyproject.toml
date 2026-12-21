@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pcda-mosaic"
-version = "0.2.3"
+version = "0.2.4"
 description = "PCDA MOSAIC models solution preparation and drying, reconstructs films and analyzes surface accessibility and interfacial contacts."
 readme = "README.md"
 license = "MIT"

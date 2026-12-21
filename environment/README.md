@@ -1,6 +1,6 @@
 # Runtime evidence
 
-For the saved-data replay of SPADES v1.0.0 with PCDA MOSAIC v0.2.3, use the [locked installation](../reproducibility/README.md#installation). The notes below describe the earlier development environment.
+For the saved-data replay of SPADES v1.0.0 with PCDA MOSAIC v0.2.4, use the [locked installation](../reproducibility/README.md#installation). The notes below describe the earlier development environment.
 
 ## Historical preparation checks
 
